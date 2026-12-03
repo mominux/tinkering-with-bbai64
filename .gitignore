@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Diagnostic archives
+bbai64-diagnostics-*/
+bbai64-diagnostics-*.tar.gz
+
+# Kernel build artifacts
+*.o
+*.ko
+*.cmd
+*.mod
+*.mod.c
+Module.symvers
+modules.order
+
+# Temporary and backup files
+*.bak
+*.swp
+*~
+
+# IDE configuration
+.vscode/
+.idea/
